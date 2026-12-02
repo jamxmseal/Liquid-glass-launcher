@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Liquid Launcher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main id="home">
+  <section id="clock" class="glass wobbly clock">
+    <div id="time">00:00</div>
+    <div id="date"></div>
+  </section>
+
+  <section id="zone">
+    <div id="widgetArea">
+      <p id="hint">Belum ada widget.<br>Ketuk “＋ Widget” di bawah.</p>
+    </div>
+    <button id="widgetBtn" class="glass wobbly pill">＋ Widget</button>
+  </section>
+
+  <nav id="dock" class="glass wobbly">
+    <div id="dockApps"></div>
+    <button id="drawerBtn" aria-label="Semua aplikasi">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="#fff">
+        <circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/>
+        <circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/>
+        <circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/>
+      </svg>
+    </button>
+  </nav>
+</main>
+
+<section id="drawer" class="glass">
+  <div class="grabber"></div>
+  <div class="search glass wobbly">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".8">
+      <circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>
+    </svg>
+    <input id="q" type="text" placeholder="Cari aplikasi…" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="go">
+    <button id="clear" hidden aria-label="Hapus">×</button>
+  </div>
+  <div id="grid"></div>
+</section>
+
+<div id="scrim" hidden>
+  <div id="menu" class="glass"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
